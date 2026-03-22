@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GULREZ — Цветочный магазин</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Marck+Script&family=Philosopher:ital,wght@1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── PRELOADER ─── -->
+<div id="preloader">
+  <!-- Floating petals -->
+  <div class="preloader-petals">
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+  </div>
+
+  <div class="preloader-logo">
+    <!-- Soft glow ring -->
+    <div class="preloader-ring"></div>
+
+    <!-- Logo image -->
+    <img class="preloader-flower" src="images/logo.png" alt="GULREZ">
+
+    <!-- Decorative divider with dot -->
+    <div class="preloader-divider">
+      <div class="preloader-divider-line"></div>
+      <div class="preloader-divider-dot"></div>
+      <div class="preloader-divider-line"></div>
+    </div>
+
+    <!-- Tagline -->
+    <p class="preloader-sub" data-i18n="preloader-sub">Цветочный магазин · Пенджикент</p>
+
+    <!-- Progress bar -->
+    <div class="preloader-progress">
+      <div class="preloader-progress-bar"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── MOBILE NAV DROPDOWN ─── -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-items">
+    <a href="#" onclick="closeMobileNav()">
+      <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+      <span data-i18n="m-nav-home">Главная</span>
+    </a>
+    <a href="#catalog" onclick="closeMobileNav()">
+      <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>
+      <span data-i18n="m-nav-catalog">Каталог</span>
+    </a>
+    <a href="#about" onclick="closeMobileNav()">
+      <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
+      <span data-i18n="m-nav-about">О нас</span>
+    </a>
+    <a href="#footer" onclick="closeMobileNav()">
+      <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.69 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.1 4.18 2 2 0 0 1 5.08 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.97.7 2.91a2 2 0 0 1-.45 2.11L9.09 9.91a16 16 0 0 0 6 6l1.17-1.17a2 2 0 0 1 2.11-.45c.94.33 1.91.57 2.91.7A2 2 0 0 1 23 16.92z"/></svg></span>
+      <span data-i18n="m-nav-contacts">Контакты</span>
+    </a>
+  </div>
+
+  <div class="mobile-nav-divider"></div>
+
+  <div class="mobile-nav-bottom">
+    <div class="lang-select-menu">
+      <button class="lang-btn active" onclick="setLang('RU',this)">RU</button>
+      <button class="lang-btn" onclick="setLang('TJ',this)">TJ</button>
+      <button class="lang-btn" onclick="setLang('EN',this)">EN</button>
+    </div>
+    <a class="mobile-login-btn" href="login.html" data-i18n="m-nav-login">Войти</a>
+  </div>
+</div>
+
+<!-- ─── TICKER ─── -->
+<div class="ticker-bar">
+  <div class="ticker-inner">
+    <span class="ticker-item"><span class="ticker-icon"></span> Свежие букеты</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> 08:00 — 22:00</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Красиво</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Аккуратно</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Вовремя</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Пенджикент, Таджикистан</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Доставка — 10 TJS</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Свежие букеты</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> 08:00 — 22:00</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Красиво</span>
+    <span class="ticker-dot"></span>    
+    <span class="ticker-item"><span class="ticker-icon"></span> Аккуратно</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Вовремя</span>
+    <span class="ticker-dot"></span>
+    <span class="ticker-item"><span class="ticker-icon"></span> Пенджикент, Таджикистан</span>
+    <span class="ticker-dot"></span>
+     <span class="ticker-item"><span class="ticker-icon"></span> Доставка — 10 TJS</span>
+    <span class="ticker-dot"></span>
+  </div>
+</div>
+
+<!-- ─── HEADER ─── -->
+<header id="header">
+  <a href="#" class="logo">
+    <img src="images/logo.png" alt="Gulrez — Цветочный магазин">
+  </a>
+
+  <nav>
+    <a href="#" data-i18n="nav-home">Главная</a>
+    <a href="#catalog" data-i18n="nav-catalog">Каталог</a>
+    <a href="#about" data-i18n="nav-about">О нас</a>
+    <a href="#footer" data-i18n="nav-contacts">Контакты</a>
+  </nav>
+
+  <div class="header-actions">
+    <!-- Search -->
+    <button class="icon-btn" title="Поиск" onclick="showToast(GULREZ_LANG[getCurrentLang()].toastSearch)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+    </button>
+
+    <!-- Favourite -->
+    <button class="icon-btn" id="wishlistBtn" title="Избранное" onclick="openWishlist()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+      <span class="wishlist-badge" id="wishlistBadge" style="display:none">0</span>
+    </button>
+
+    <!-- Cart -->
+    <button class="icon-btn" title="Корзина" onclick="openCart()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+
+    <a class="btn-login" data-i18n="nav-login" href="login.html">Войти</a>
+
+    <button class="burger" onclick="openMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="hero" id="hero">
+  <div class="slides-wrapper">
+    <div class="slide slide-1 active"></div>
+    <div class="slide slide-2"></div>
+    <div class="slide slide-3"></div>
+    <div class="slide slide-4"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-content-top">
+      <span class="hero-eyebrow" data-i18n="hero-eyebrow">Цветочный магазин Gulrez · Пенджикент</span>
+      <h1 class="hero-quote visible" id="heroQuote">
+        Если любовь заставляет тебя расцветать — не сомневайся, это настоящее
+      </h1>
+      <p class="hero-sub visible" data-i18n="hero-sub">Авторские букеты с доставкой в день заказа</p>
+    </div>
+    <div class="hero-cta visible">
+      <a href="#catalog" class="btn-primary" data-i18n="hero-cta">Смотреть каталог</a>
+    </div>
+  </div>
+
+  <div class="slide-dots" id="slideDots">
+    <button class="dot active" onclick="goToSlide(0)"></button>
+    <button class="dot" onclick="goToSlide(1)"></button>
+    <button class="dot" onclick="goToSlide(2)"></button>
+    <button class="dot" onclick="goToSlide(3)"></button>
+  </div>
+
+  <div class="scroll-hint" data-i18n="hero-scroll">Прокрути</div>
+</section>
+
+<!-- ─── CATALOG ─── -->
+<section class="catalog" id="catalog">
+  <div class="section-header fade-up">
+    <div>
+      <span class="section-label" data-i18n="catalog-label">Каталог</span>
+      <h2 class="section-title" data-i18n="catalog-title">Популярные букеты</h2>
+      <p class="section-desc" data-i18n="catalog-desc">Свежие цветы каждый день — от нежных пастелей до ярких акцентов для любого повода.</p>
+    </div>
+    <a href="#" class="btn-primary" style="align-self:flex-end" data-i18n="catalog-view-all">Весь каталог</a>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- Card 1 -->
+    <div class="product-card fade-up" data-product-index="0" onclick="openModal(0)"  style="cursor:pointer">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Красные тюльпаны" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Красные тюльпаны 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Красные тюльпаны 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag">Хит</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Красные тюльпаны</h3>
+        <p class="product-desc">15 бархатных красных тюльпанов с зеленью — классика весны</p>
+        <div class="product-footer">
+          <span class="product-price">20 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="product-card fade-up" data-product-index="1" onclick="openModal(1)" style="cursor:pointer;transition-delay:0.1s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Happy Women's Day" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Happy Women's Day 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Happy Women's Day 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag">Новинка</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Happy Women's Day <small style="font-size:13px;font-style:italic;color:var(--clay)">Размер S</small></h3>
+        <p class="product-desc">Нежный букет из роз, матиол и эвкалипта — признание без слов</p>
+        <div class="product-footer">
+          <span class="product-price">230 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="product-card fade-up" data-product-index="2" onclick="openModal(2)" style="cursor:pointer;transition-delay:0.2s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Пион Фрезия" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Пион Фрезия 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Пион Фрезия 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Пион &amp; Фрезия</h3>
+        <p class="product-desc">Пышные пионы с веточками фрезии — аромат и роскошь в одном букете</p>
+        <div class="product-footer">
+          <span class="product-price">410 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="product-card fade-up" data-product-index="3" onclick="openModal(3)" style="cursor:pointer;transition-delay:0.3s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Grand Rose" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Grand Rose 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Grand Rose 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:var(--bark)">Premium</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Grand Rose Bouquet</h3>
+        <p class="product-desc">51 роза в авторской упаковке — подарок, который не забудут никогда</p>
+        <div class="product-footer">
+          <span class="product-price">610 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="product-card fade-up" data-product-index="4" onclick="openModal(4)" style="cursor:pointer;transition-delay:0.0s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Белые хризантемы" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Белые хризантемы 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Белые хризантемы 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:#7a8f6e">Свежий</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Белые хризантемы</h3>
+        <p class="product-desc">Нежный букет из 20 белоснежных хризантем — символ чистоты и искренности</p>
+        <div class="product-footer">
+          <span class="product-price">180 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="product-card fade-up" data-product-index="5" onclick="openModal(5)" style="cursor:pointer;transition-delay:0.1s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Лавандовый сон" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Лавандовый сон 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Лавандовый сон 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:#9b7bb8">Топ</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Лавандовый сон</h3>
+        <p class="product-desc">Букет из лаванды и эустомы — романтика в каждом стебле, аромат на весь день</p>
+        <div class="product-footer">
+          <span class="product-price">270 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="product-card fade-up" data-product-index="6" onclick="openModal(6)" style="cursor:pointer;transition-delay:0.2s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Жёлтые подсолнухи" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Жёлтые подсолнухи 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Жёлтые подсолнухи 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:#d4a84b">Лето</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Солнечные подсолнухи</h3>
+        <p class="product-desc">15 ярких подсолнухов с зеленью — заряд позитива и летнего настроения</p>
+        <div class="product-footer">
+          <span class="product-price">150 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="product-card fade-up" data-product-index="7" onclick="openModal(7)" style="cursor:pointer;transition-delay:0.3s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Микс пастель" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Микс пастель 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Микс пастель 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:var(--rose)">Хит</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Пастельный микс</h3>
+        <p class="product-desc">Нежный микс из роз, ранункулюсов и альстромерий в пастельных тонах</p>
+        <div class="product-footer">
+          <span class="product-price">320 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="product-card fade-up" data-product-index="8" onclick="openModal(8)" style="cursor:pointer;transition-delay:0.4s">
+      <div class="product-img">
+        <div class="product-gallery" data-current="0">
+          <div class="gallery-track">
+            <div class="gallery-slide"><img src="images/5.jpg" alt="Орхидея" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/6.jpg" alt="Орхидея 2" loading="lazy"></div>
+            <div class="gallery-slide"><img src="images/7.jpg" alt="Орхидея 3" loading="lazy"></div>
+          </div>
+          <button class="gallery-arrow gallery-arrow-prev" onclick="galleryPrev(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="gallery-arrow gallery-arrow-next" onclick="galleryNext(this, event)">
+            <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+          </button>
+          <div class="gallery-dots">
+            <button class="gallery-dot active" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+            <button class="gallery-dot" onclick="event.stopPropagation()"></button>
+          </div>
+          <span class="gallery-counter">1 / 3</span>
+        </div>
+        <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)" title="В избранное">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+        <span class="product-tag" style="background:var(--bark)">Premium</span>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">Королевская орхидея</h3>
+        <p class="product-desc">Элегантная орхидея фаленопсис в керамическом горшке — роскошь на долгие месяцы</p>
+        <div class="product-footer">
+          <span class="product-price">490 <span>TJS</span></span>
+          <button class="btn-cart" onclick="event.stopPropagation(); addToCart(this)">В корзину</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section class="about" id="about">
+  <div class="about-inner">
+
+    <div class="about-left fade-up">
+      <span class="section-label" data-i18n="about-label">О нас</span>
+      <h2 class="section-title" data-i18n="about-title">Живая красота — каждый день</h2>
+      <div class="about-text">
+        <p data-i18n="about-text-0">Мы верим, что цветы — это не просто подарок, а язык самых глубоких чувств. Каждый букет создаётся руками наших флористов с трепетом и вниманием к деталям.</p>
+        <p data-i18n="about-text-1">Работаем только со свежими цветами — поставки напрямую с лучших ферм. Гарантируем свежесть каждого букета.</p>
+        <p data-i18n="about-text-2">Студия Gulrez в Пенджикенте. Пишите в Direct или WhatsApp — ответим быстро!</p>
+      </div>
+      <div class="about-stat-row">
+        <div class="about-stat">
+          <span>5+</span>
+          <label data-i18n="stat-1-label">лет в деле</label>
+        </div>
+        <div class="about-stat">
+          <span>2400</span>
+          <label data-i18n="stat-2-label">счастливых клиентов</label>
+        </div>
+        <div class="about-stat">
+          <span>100%</span>
+          <label data-i18n="stat-3-label">свежесть</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-gallery fade-up" style="transition-delay:0.15s">
+      <div class="about-img">
+        <img src="images/30.jpg" alt="Флористическая студия" loading="lazy">
+      </div>
+      <div class="about-img">
+        <img src="images/31.jpg" alt="Работа флориста" loading="lazy">
+      </div>
+      <div class="about-img">
+        <img src="images/32.jpg" alt="Цветочный магазин" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── DELIVERY & PAYMENT ─── -->
+<section class="delivery-section" id="delivery">
+
+  <span class="delivery-eyebrow" data-i18n="delivery-eyebrow">Доставка и оплата</span>
+  <h2 class="delivery-title" data-i18n="delivery-title">Как заказать и оплатить</h2>
+  <div class="delivery-title-line"></div>
+  <p class="delivery-subtitle" data-i18n="delivery-subtitle">Быстрая доставка по Пенджикенту и удобные способы оплаты для вашего комфорта.</p>
+
+  <div class="delivery-cards">
+
+    <!-- Delivery card -->
+    <div class="delivery-card fade-up">
+      <div class="delivery-card-title" data-i18n="delivery-card-title">Доставка</div>
+      <span class="delivery-card-sub" data-i18n="delivery-card-sub">Ежедневно с 08:00 до 22:00</span>
+      <ul class="delivery-list">
+        <li><span class="delivery-check">✓</span> <span data-i18n="delivery-li-0">Доставка по Пенджикенту — 10 TJS</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="delivery-li-1">Доставка в день заказа</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="delivery-li-2">Заказы принимаются по телефону или через соцсети</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="delivery-li-3">Самовывоз из магазина — бесплатно</span></li>
+      </ul>
+      <div class="delivery-card-footer">
+        <a href="https://wa.me/992000000000" class="btn-delivery" target="_blank" data-i18n="delivery-btn">Заказать доставку</a>
+        <span class="delivery-stamp" data-i18n="delivery-stamp">Быстро и удобно</span>
+      </div>
+    </div>
+
+    <!-- Payment card -->
+    <div class="delivery-card fade-up" style="transition-delay:0.12s">
+      <div class="delivery-card-title" data-i18n="payment-card-title">Оплата</div>
+      <span class="delivery-card-sub" data-i18n="payment-card-sub">Удобные способы оплаты</span>
+      <ul class="delivery-list">
+        <li><span class="delivery-check">✓</span> <span data-i18n="payment-li-0">Оплата через Алиф</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="payment-li-1">Оплата через Душанбе Сити</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="payment-li-2">Наличными при получении</span></li>
+        <li><span class="delivery-check">✓</span> <span data-i18n="payment-li-3">Перевод на карту</span></li>
+      </ul>
+      <div class="delivery-card-footer">
+        <a href="https://wa.me/992000000000" class="btn-delivery" target="_blank" data-i18n="payment-btn">Написать нам</a>
+        <span class="delivery-stamp" data-i18n="payment-stamp">Всегда на связи</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer id="footer" style="margin-top: 64px;">
+<div class="footer-inner">
+
+  <div class="footer-grid-main">
+
+    <!-- Col 1: Brand -->
+    <div class="footer-brand">
+      <div class="footer-logo-wrap">
+        <img src="images/logo.png" alt="Gulrez">
+      </div>
+      <p class="footer-brand-desc" data-i18n="footer-brand-desc">Цветочная мастерская в Пенджикенте. Свежие букеты с доставкой — с заботой о каждой детали.</p>
+      <div class="footer-socials">
+        <!-- Instagram -->
+        <a href="https://instagram.com/gulrez" class="footer-social-btn" target="_blank" rel="noopener" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none">
+            <defs><linearGradient id="igF" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="50%" stop-color="#dc2743"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs>
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="url(#igF)" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4" stroke="url(#igF)" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="url(#igF)"/>
+          </svg>
+        </a>
+        <!-- WhatsApp -->
+        <a href="https://wa.me/992000000000" class="footer-social-btn" target="_blank" rel="noopener" title="WhatsApp">
+          <svg viewBox="0 0 24 24" width="18" height="18">
+            <path d="M20.52 3.48A11.93 11.93 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.17 1.59 5.99L0 24l6.18-1.56A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.22-3.48-8.52z" fill="#25D366" opacity="0.2"/>
+            <path d="M17.47 14.38c-.28-.14-1.65-.81-1.91-.9-.26-.1-.44-.14-.63.14-.19.28-.73.9-.89 1.08-.16.18-.33.2-.61.07-.28-.14-1.18-.44-2.25-1.4-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.13-.12.28-.33.42-.49.14-.16.19-.28.28-.46.1-.18.05-.34-.02-.48-.07-.14-.63-1.52-.86-2.08-.23-.54-.46-.47-.63-.48H8.8c-.18 0-.47.07-.71.33-.24.26-.93.91-.93 2.22s.95 2.58 1.09 2.76c.14.18 1.88 2.87 4.55 4.02.64.27 1.13.44 1.52.56.64.2 1.22.17 1.68.1.51-.08 1.58-.65 1.8-1.27.22-.63.22-1.16.15-1.27-.06-.11-.25-.18-.53-.31z" fill="#25D366"/>
+            <path d="M12 2.04C6.49 2.04 2.04 6.49 2.04 12c0 1.96.54 3.8 1.48 5.38L2.04 22l4.74-1.46A9.92 9.92 0 0 0 12 21.96c5.51 0 9.96-4.45 9.96-9.96S17.51 2.04 12 2.04z" fill="none" stroke="#25D366" stroke-width="1.2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Col 2: Quick links -->
+    <div class="footer-col">
+      <h4 data-i18n="footer-links-title">Быстрые ссылки</h4>
+      <ul>
+        <li><a href="#" class="footer-nav-link" data-i18n="footer-nav-home">Главная</a></li>
+        <li><a href="#catalog" class="footer-nav-link" data-i18n="footer-nav-catalog">Каталог</a></li>
+        <li><a href="#about" class="footer-nav-link" data-i18n="footer-nav-about">О нас</a></li>
+        <li><a href="#footer" class="footer-nav-link" data-i18n="footer-nav-contacts">Контакты</a></li>
+      </ul>
+    </div>
+
+    <!-- Col 3: Hours + Contacts -->
+    <div class="footer-col">
+      <h4 data-i18n="footer-hours-title">Часы работы</h4>
+      <ul>
+        <li>
+          <span class="open-dot"></span>
+          <span data-i18n="footer-hours-value">Ежедневно: 08:00 — 22:00</span>
+        </li>
+        <li>
+          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span data-i18n="footer-delivery">Доставка — 10 TJS</span>
+        </li>
+      </ul>
+
+      <h4 style="margin-top:24px;" data-i18n="footer-contacts-title">Контакты</h4>
+      <ul>
+        <li>
+          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="footer-address">г. Пенджикент, Таджикистан</span>
+        </li>
+        <li>
+          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.69 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.1 4.18 2 2 0 0 1 5.08 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.97.7 2.91a2 2 0 0 1-.45 2.11L9.09 9.91a16 16 0 0 0 6 6l1.17-1.17a2 2 0 0 1 2.11-.45c.94.33 1.91.57 2.91.7A2 2 0 0 1 23 16.92z"/></svg>
+          <a href="tel:+992000000000">+992 ___ ___ ___</a>
+        </li>
+        <li>
+          <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <a href="https://wa.me/992000000000" target="_blank" rel="noopener">WhatsApp</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <span data-i18n="footer-copyright" class="footer-copy-text">
+      &copy; 2026 GULREZ
+      <span class="footer-sep">|</span>
+      <span data-i18n="footer-dev-label">Разработка</span>
+      <a href="https://t.me/xalilov_uc" target="_blank" rel="noopener" class="footer-sino-link">SINO IT</a>
+    </span>
+    <span data-i18n="footer-made-with" class="footer-made">Сделано с ♡</span>
+  </div>
+
+</div>
+</footer>
+
+<!-- Toast -->
+<!-- ─── PRODUCT MODAL ─── -->
+<div class="modal-overlay" id="productModal" onclick="handleModalOverlayClick(event)">
+  <div class="modal-sheet" id="modalSheet">
+    <div class="modal-handle"></div>
+
+    <div class="modal-header">
+      <button class="modal-close" onclick="closeModal()">
+        <svg viewBox="0 0 24 24" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="modal-like-btn" id="modalLikeBtn" onclick="toggleModalLike(event)">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+      </button>
+    </div>
+
+    <img class="modal-main-img" id="modalMainImg" src="" alt="">
+
+    <div class="modal-thumbs" id="modalThumbs"></div>
+
+    <div class="modal-content">
+      <span class="modal-tag" id="modalTag">Хит</span>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-info-grid" id="modalInfoGrid"></div>
+
+      <div class="modal-likes-row">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span class="modal-likes-text" id="modalLikes"></span>
+      </div>
+
+      <div class="modal-delivery-row">
+        <div class="modal-delivery-icon">🚚</div>
+        <div class="modal-delivery-text">
+          <strong data-i18n="modal-delivery-title">Доставка по Пенджикенту</strong>
+          <span data-i18n="modal-delivery-text">Стоимость доставки — 10 TJS · 08:00–22:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-action-bar">
+      <div class="modal-qty">
+        <button class="modal-qty-btn" onclick="changeQty(-1)">−</button>
+        <span class="modal-qty-num" id="modalQty">1</span>
+        <button class="modal-qty-btn" onclick="changeQty(1)">+</button>
+      </div>
+      <button class="modal-add-btn" onclick="modalAddToCart()">
+        <span data-i18n="modal-add-btn">В корзину</span>
+        <span class="modal-add-price" id="modalPriceBtn"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── WISHLIST PANEL ─── -->
+<div class="wishlist-overlay" id="wishlistOverlay" onclick="closeWishlist()"></div>
+<aside class="wishlist-panel" id="wishlistPanel">
+
+  <div class="wishlist-panel-header">
+    <div class="wishlist-panel-title-wrap">
+      <svg viewBox="0 0 24 24" fill="var(--rose)" stroke="var(--rose)" stroke-width="1.4" width="20" height="20">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+      <span class="wishlist-panel-title" id="wishlistPanelTitle">Избранное</span>
+      <span class="wishlist-count-pill" id="wishlistCountPill">0</span>
+    </div>
+    <button class="wishlist-close-btn" onclick="closeWishlist()" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="16" height="16" fill="none">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Empty state (visible when no items) -->
+  <div class="wishlist-empty" id="wishlistEmpty">
+    <div class="wishlist-empty-icon">
+      <svg viewBox="0 0 64 64" fill="none" width="42" height="42">
+        <path d="M32 54s-24-13-24-28a13 13 0 0 1 24-7 13 13 0 0 1 24 7c0 15-24 28-24 28z"
+              stroke="var(--rose)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <p class="wishlist-empty-title" id="wishlistEmptyTitle">Пусто пока...</p>
+    <p class="wishlist-empty-sub" id="wishlistEmptySub">Нажмите ♡ на любом букете — и он появится здесь</p>
+    <button class="wishlist-empty-cta" onclick="closeWishlist(); document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">
+      Посмотреть каталог
+    </button>
+  </div>
+
+  <!-- Cards list -->
+  <div class="wishlist-body" id="wishlistBody"></div>
+
+  <!-- Footer with total + action -->
+  <div class="wishlist-footer" id="wishlistFooter">
+    <div class="wishlist-footer-row">
+      <div>
+        <span class="wishlist-footer-label" id="wlFooterLabel">Итого</span>
+        <p class="wishlist-footer-items-note" id="wlItemsNote"></p>
+      </div>
+      <span class="wishlist-footer-total" id="wlFooterTotal">0 <span>TJS</span></span>
+    </div>
+    <button class="wl-btn-all-cart" onclick="addAllToCart()">
+      <span id="wlAllCartLabel">Добавить всё в корзину</span>
+    </button>
+  </div>
+
+</aside>
+
+
+<!-- ─── CART OVERLAY ─── -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<!-- ─── CART PANEL ─── -->
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-panel-bg"></div>
+
+  <!-- Header -->
+  <div class="cart-header">
+    <div class="cart-header-left">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8" stroke-linecap="round" width="20" height="20">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span class="cart-title" id="cartPanelTitle">Корзина</span>
+      <span class="cart-count-pill" id="cartCountPill">0</span>
+    </div>
+    <button class="cart-close-btn" onclick="closeCart()">
+      <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" width="16" height="16">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Steps -->
+  <div class="cart-steps" id="cartStepsBar">
+    <div class="cart-step active" id="cartStep1Ind">
+      <div class="cart-step-num">1</div>
+      <span class="cart-step-name">Корзина</span>
+    </div>
+    <div class="cart-step-line"></div>
+    <div class="cart-step" id="cartStep2Ind">
+      <div class="cart-step-num">2</div>
+      <span class="cart-step-name">Оформление</span>
+    </div>
+    <div class="cart-step-line"></div>
+    <div class="cart-step" id="cartStep3Ind">
+      <div class="cart-step-num">3</div>
+      <span class="cart-step-name">Готово</span>
+    </div>
+  </div>
+
+  <!-- Body -->
+  <div class="cart-body" id="cartBody">
+
+    <!-- STEP 1: Items + extras -->
+    <div id="cartViewStep1">
+      <div class="cart-step1" id="cartItemsList">
+        <!-- filled by JS -->
+      </div>
+
+      <!-- Empty state -->
+      <div class="cart-empty" id="cartEmptyState" style="display:none">
+        <div class="cart-empty-icon">🛍️</div>
+        <p class="cart-empty-title">Корзина пуста</p>
+        <p class="cart-empty-sub">Добавьте букеты из нашего каталога</p>
+        <button class="cart-empty-cta" onclick="closeCart(); document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">
+          Смотреть каталог
+        </button>
+      </div>
+
+      <!-- Extras (hidden when empty) -->
+      <div id="cartExtrasSection" style="display:none">
+        <div class="cart-step1" style="padding-top:0">
+
+          <p class="cart-extras-title">Добавить к заказу</p>
+
+          <!-- Открытка -->
+          <div class="cart-extra-row" id="extraCard" onclick="toggleExtra('card')">
+            <img class="cart-extra-img" src="images/otkritka.jpg" alt="Открытка" onerror="this.style.background='var(--blush)';this.src=''">
+            <div class="cart-extra-info">
+              <div class="cart-extra-name">Открытка</div>
+              <div class="cart-extra-sub">С любым пожеланием 💌</div>
+            </div>
+            <span class="cart-extra-price" style="color:var(--leaf);font-size:12px;letter-spacing:0.06em">БЕСПЛАТНО</span>
+            <div class="cart-extra-check">✓</div>
+          </div>
+
+          <!-- Шоколадка 1 -->
+          <div class="cart-extra-row" id="extraChoc1" onclick="toggleExtra('choc1')">
+            <img class="cart-extra-img" src="images/saka.jpg" alt="Шоколадка" onerror="this.style.background='var(--sand)';this.src=''">
+            <div class="cart-extra-info">
+              <div class="cart-extra-name">Шоколад MILK</div>
+              <div class="cart-extra-sub">Молочный, 100г 🍫</div>
+            </div>
+            <div class="cart-extra-qty" id="choc1Qty" onclick="event.stopPropagation()">
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc1',-1)">−</button>
+              <span class="cart-extra-qty-num" id="choc1QtyNum">1</span>
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc1',+1)">+</button>
+            </div>
+            <span class="cart-extra-price" id="choc1Price">10 TJS</span>
+            <div class="cart-extra-check">✓</div>
+          </div>
+
+          <!-- Шоколадка 2 -->
+          <div class="cart-extra-row" id="extraChoc2" onclick="toggleExtra('choc2')">
+            <img class="cart-extra-img" src="images/saka2.jpg" alt="Шоколадка 2" onerror="this.style.background='var(--sand)';this.src=''">
+            <div class="cart-extra-info">
+              <div class="cart-extra-name">Шоколад ANPELGOLD</div>
+              <div class="cart-extra-sub">Горький 72%, 80г 🍫</div>
+            </div>
+            <div class="cart-extra-qty" id="choc2Qty" onclick="event.stopPropagation()">
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc2',-1)">−</button>
+              <span class="cart-extra-qty-num" id="choc2QtyNum">1</span>
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc2',+1)">+</button>
+            </div>
+            <span class="cart-extra-price" id="choc2Price">11 TJS</span>
+            <div class="cart-extra-check">✓</div>
+          </div>
+
+          <!-- Шоколадка 3 -->
+          <div class="cart-extra-row" id="extraChoc3" onclick="toggleExtra('choc3')">
+            <img class="cart-extra-img" src="images/saka3.jpg" alt="Шоколадка 3" onerror="this.style.background='var(--sand)';this.src=''">
+            <div class="cart-extra-info">
+              <div class="cart-extra-name">Шоколад Трюфель</div>
+              <div class="cart-extra-sub">Ассорти, 120г 🍫</div>
+            </div>
+            <div class="cart-extra-qty" id="choc3Qty" onclick="event.stopPropagation()">
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc3',-1)">−</button>
+              <span class="cart-extra-qty-num" id="choc3QtyNum">1</span>
+              <button class="cart-extra-qty-btn" onclick="changeExtraQty('choc3',+1)">+</button>
+            </div>
+            <span class="cart-extra-price" id="choc3Price">15 TJS</span>
+            <div class="cart-extra-check">✓</div>
+          </div>
+
+        </div>
+        <div class="cart-step1-bottom"></div>
+      </div>
+    </div><!-- /step1 -->
+
+    <!-- STEP 2: Order form -->
+    <div id="cartViewStep2" style="display:none">
+      <div class="cart-step2" style="padding-bottom: 16px;">
+
+        <!-- Recipient toggle -->
+        <p class="cart-form-label" style="margin-bottom:12px; margin-top:4px;">Кому заказываем?</p>
+        <div class="cart-recipient-toggle">
+          <div class="cart-rec-btn active" id="recSelf" onclick="setRecipient('self')">
+            <span class="cart-rec-emoji">🙋</span>
+            <div class="cart-rec-label">Себе</div>
+            <div class="cart-rec-sub">Заберу сам(а)</div>
+          </div>
+          <div class="cart-rec-btn" id="recOther" onclick="setRecipient('other')">
+            <span class="cart-rec-emoji">🎁</span>
+            <div class="cart-rec-label">Другому</div>
+            <div class="cart-rec-sub">Отправить в подарок</div>
+          </div>
+        </div>
+
+        <!-- Fields for SELF -->
+        <div id="formSelf">
+          <div class="cart-form-section">
+            <label class="cart-form-label">Ваше имя *</label>
+            <input class="cart-input" id="selfName" type="text" placeholder="Как вас зовут?" autocomplete="name">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Номер телефона *</label>
+            <input class="cart-input" id="selfPhone" type="tel" placeholder="+992 ___ __ __" autocomplete="tel">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Адрес доставки *</label>
+            <input class="cart-input" id="selfAddress" type="text" placeholder="Улица, дом, квартира">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Комментарий к заказу</label>
+            <textarea class="cart-textarea" id="selfComment" placeholder="Пожелания по доставке, время, детали..."></textarea>
+          </div>
+        </div>
+
+        <!-- Fields for OTHER -->
+        <div id="formOther" style="display:none">
+          <div class="cart-form-section">
+            <label class="cart-form-label">Имя получателя *</label>
+            <input class="cart-input" id="otherRecName" type="text" placeholder="Кому адресован подарок?">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Телефон получателя *</label>
+            <input class="cart-input" id="otherRecPhone" type="tel" placeholder="+992 ___ __ __">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Ваш номер телефона *</label>
+            <input class="cart-input" id="otherSenderPhone" type="tel" placeholder="+992 ___ __ __" autocomplete="tel">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Адрес получателя *</label>
+            <input class="cart-input" id="otherAddress" type="text" placeholder="Куда доставить?">
+          </div>
+          <div class="cart-form-section">
+            <label class="cart-form-label">Комментарий</label>
+            <textarea class="cart-textarea" id="otherComment" placeholder="Текст для открытки, пожелания..."></textarea>
+          </div>
+        </div>
+
+        <!-- Mini order summary -->
+        <div class="cart-order-summary" id="cartOrderSummary">
+          <!-- filled by JS -->
+        </div>
+
+      </div>
+    </div><!-- /step2 -->
+
+    <!-- STEP 3: Confirm -->
+    <div id="cartViewStep3" style="display:none">
+      <div class="cart-confirm">
+        <div class="cart-confirm-icon">✿</div>
+        <p class="cart-confirm-title">Заказ оформлен!</p>
+        <p class="cart-confirm-order-num" id="cartOrderNum">#GULREZ-0000</p>
+        <p class="cart-confirm-sub">Мы получили ваш заказ и скоро свяжемся с вами для подтверждения 🌸</p>
+        <button class="cart-empty-cta" style="margin-top:8px" onclick="closeCart()">Закрыть</button>
+      </div>
+    </div>
+
+  </div><!-- /cart-body -->
+
+  <!-- Sticky footer -->
+  <div class="cart-footer" id="cartFooter">
+    <div class="cart-footer-total-row">
+      <div>
+        <div class="cart-footer-label">Итого</div>
+        <div class="cart-footer-note" id="cartFooterNote"></div>
+      </div>
+      <div class="cart-footer-total" id="cartFooterTotal">0 <span>TJS</span></div>
+    </div>
+    <button class="cart-btn-next" id="cartNextBtn" onclick="cartNextStep()">
+      <span id="cartNextLabel">Перейти к оформлению</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="16" height="16">
+        <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+      </svg>
+    </button>
+    <button class="cart-btn-back" id="cartBackBtn" onclick="cartPrevStep()" style="display:none">
+      ← Назад к корзине
+    </button>
+  </div>
+
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+<script src="language.js"></script>
+</body>
+</html>
